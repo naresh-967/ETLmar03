@@ -1,0 +1,38 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "ap-south-1",
+      "eventTime": "2026-03-03T03:25:46.942Z",
+      "eventName": "ObjectCreated:Put",
+      "userIdentity": {
+        "principalId": "ARY9WRGFPVV82"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "110.225.61.49"
+      },
+      "responseElements": {
+        "x-amz-request-id": "TYG4APCV2G0N5HC8",
+        "x-amz-id-2": "m+osxEo17kUMet9Mj1kbbH9UMRcby30ZzmWYhzHp21OLDg7aUQBNOrnQlzo3ftqm0Jj5Sf9zEHlPApapd-rWsAHREzkweiTw"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "1d06b895-e946-45ad-991e-81682d5e3c74",
+        "bucket": {
+          "name": "bucketmar03",
+          "ownerIdentity": {
+            "principalId": "ARY9WRGFPVV82"
+          },
+          "arn": "arn:aws:s3:::bucketmar03"
+        },
+        "object": {
+          "key": "source/cars_dataset.csv",
+          "size": 1983,
+          "eTag": "e3c1538ccb0c76c3e01148a71f504037",
+          "sequencer": "0069A654BAE60403CB"
+        }
+      }
+    }
+  ]
+}
